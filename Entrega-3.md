@@ -6,6 +6,7 @@
 
 # Video Sustentacion
 [Video Sustentacion](https://youtu.be/wqgoLvftxVo)
+Disclaimer: mi micrófono estaba malo perdón el mal audio att. Daniel
 
 
 
