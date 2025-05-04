@@ -5,7 +5,7 @@
 [P3-Arquitectura de la aplicación](https://github.com/user-attachments/files/20026170/Arquitectura.pdf)
 
 # Video Sustentacion
-[Video Sustentacion](https://youtu.be/F1j4XAZ9oBY)
+[Video Sustentacion](https://youtu.be/wqgoLvftxVo)
 
 
 
